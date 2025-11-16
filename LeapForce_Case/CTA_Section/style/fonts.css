@@ -1,0 +1,23 @@
+@font-face {
+    font-family: "TT Commons Pro";
+    src: url("../fonts/TT_Commons_Pro/TT Commons Pro Normal.otf") format("opentype");
+    font-weight: 450;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "TT Commons Pro";
+    src: url("../fonts/TT_Commons_Pro/TT Commons Pro DemiBold.otf") format("opentype");
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "GT Alpina";
+    src: url("../fonts/GTAlpina/GTAlpina-Light.otf") format("opentype");
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}

@@ -1,0 +1,35 @@
+1. Label
+- Optioneel
+- Default value: Label
+- Tooltip: Korte intro
+- Constraints: Max 50 tekens
+2. Section title
+- Required
+- Default value: Mandatory title about the call-to-action here
+- Tooltip: Hoofdtitel van de website
+- Contstraints: Max 120 tekens
+3. Section body 
+- Optioneel
+- Default value: Optional body copy goes here
+- Tooltip: Tekst wat de titel versterkt
+- Constraints: Max 250 tekens
+4. Optional button
+- Optioneel
+- Default value: Optional button
+- Tooltip: Een optionele knop voor een cta
+- Constraints: Max 30 tekens
+5. Card title
+- Required
+- Default value: Title
+- Tooltip: Titel onderaan de afbeelding
+- Constraints: Ma 60 tekens
+6. Card description
+- Optioneel
+- Default value: Korte tekst die de titel versterkt
+- Tooltip: Korte beschrijving onder de titel
+- Constraints: Max 160 tekens
+7. Card button
+- Required
+- Default value: 
+- Tooltip: Link waar de knop naartoe gaat
+- Constraints: Geldige URL
